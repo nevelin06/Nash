@@ -1,0 +1,76 @@
+{
+  "mode": "research_only",
+  "max_workers": 4,
+  "default_status": "planned",
+  "rules": [
+    "No wallet access or live orders",
+    "Missing evidence means abstain",
+    "Independent proposals before review",
+    "Correlated signals are not independent confirmation",
+    "Security and risk veto cannot be overridden",
+    "Measure out-of-sample net returns after costs",
+    "No automatic promotion without validation"
+  ],
+  "divisions": {
+    "Discovery": [
+      "HUNTER",
+      "LAUNCH",
+      "MEME",
+      "SOLANA",
+      "BASE",
+      "ETHEREUM",
+      "VOLUME",
+      "WHALE",
+      "SOCIAL",
+      "NEWS"
+    ],
+    "Strategy": [
+      "SNIPER",
+      "TREND",
+      "REVERSAL",
+      "BREAKOUT",
+      "SCALPER",
+      "PULLBACK",
+      "MOMENTUM",
+      "RANGE",
+      "RELATIVE_STRENGTH",
+      "VOLATILITY"
+    ],
+    "Security": [
+      "GUARDIAN",
+      "HONEYPOT",
+      "OWNERSHIP",
+      "HOLDERS",
+      "LIQUIDITY_LOCK",
+      "MANIPULATION",
+      "CONTRACT",
+      "SELLABILITY",
+      "DATA_VALIDATOR",
+      "SOURCE_CHECK"
+    ],
+    "Profit": [
+      "COST",
+      "SLIPPAGE",
+      "GAS",
+      "ROUTER",
+      "EXIT",
+      "TRAILING",
+      "DRAWDOWN",
+      "EXPOSURE",
+      "CORRELATION",
+      "POSITION_SIZE"
+    ],
+    "Research": [
+      "QUANT",
+      "BACKTEST",
+      "WALK_FORWARD",
+      "BENCHMARK",
+      "REGIME",
+      "CALIBRATION",
+      "AUDITOR",
+      "BEAR",
+      "BULL",
+      "MASTER"
+    ]
+  }
+}
