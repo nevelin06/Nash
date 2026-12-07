@@ -1,0 +1,2 @@
+# Research consensus
+Three deterministic strategy modules and two veto modules exchange structured votes via a coordinator. Thresholds are illustrative, not validated. Inputs require independently verified security, costs and freshness; no live adapters currently supply them. No orders, expected returns, LLMs or profitability claims. Run python -m unittest discover -s engine. References for future integration: https://github.com/langchain-ai/langgraph and https://github.com/freqtrade/freqtrade.
